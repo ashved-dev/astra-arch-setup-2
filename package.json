@@ -1,0 +1,15 @@
+{
+  "name": "astra-arch-setup-2",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "lint": "echo \"No lint checks configured\"",
+    "build": "echo \"No build checks configured\"",
+    "test:unit": "node --test tests/unit/*.js",
+    "test:e2e": "playwright test tests/e2e",
+    "test": "npm run test:unit && npm run test:e2e"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.61.1"
+  }
+}
