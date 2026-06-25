@@ -1,0 +1,13 @@
+node_modules/
+dist/
+playwright-report/
+test-results/
+
+# generated build artifacts
+tsconfig.*.tsbuildinfo
+vite.config.d.ts
+playwright.config.d.ts
+vitest.config.d.ts
+vite.config.js
+playwright.config.js
+vitest.config.js
